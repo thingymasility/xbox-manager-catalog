@@ -20,12 +20,12 @@
   },
 
   {
-    "name": "Test file",
-    "description": "test file.",
-    "type": "GOD",
+    "name": "Fce360",
+    "description": "NES emulator.",
+    "type": "Homebrew",
     "status": "available",
-    "url": "https://sto2.romsforever.co/0:/Xbox-360-Digital/Escapists%2C%20The%20(World)%20(GOD).zip?e=1796251975&s=toDqHT6yR7AU8ombVtebz4ATkroiWyAa-CfNpPcoRK8",
-    "sha256": "",
+    "url": "https://github.com/frankischilling/fce360-enhanced/releases/download/fce360-enhanced0-8-11/FCE360-Enhanced-0.8.11-xex.zip",
+    "sha256": "67bf6567bb267934fa5463b23a462c48a6a096da7e973ab10ba1c09a2b579956",
     "dlc": []
   }
 
