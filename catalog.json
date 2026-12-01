@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Snes 360 Enhanced",
+    "description": "Snes Emulator for 360, extract file them upload the folder.",
+    "type": "Homebrew",
+    "status": "available",
+    "url": "https://github.com/frankischilling/snes360-enhanced/releases/download/0.40/snes360-enhanced.v0.40.zip",
+    "sha256": "2274cac8826182fc9eaf6ef9fd49b96148159363aae89ea96e72e54e50da15be",
+    "dlc": []
+  }
+]
