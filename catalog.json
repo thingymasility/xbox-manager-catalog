@@ -9,15 +9,3 @@
     "dlc": []
   }
 ]
-
-[
-  {
-    "name": "Pcsxr",
-    "description": "Ps1 Emulator for xbox 360.",
-    "type": "Homebrew",
-    "status": "available",
-    "url": "https://github.com/Wolf3s/pcsxr-360/releases/download/v2.1.1a/PCSXR360.2.1.1a.rar",
-    "sha256": "",
-    "dlc": []
-  }
-]
