@@ -17,5 +17,16 @@
     "url": "https://github.com/Wolf3s/pcsxr-360/releases/download/v2.1.1a/PCSXR360.2.1.1a.rar",
     "sha256": "",
     "dlc": []
+  },
+
+  {
+    "name": "Test file",
+    "description": "test file.",
+    "type": "GOD",
+    "status": "available",
+    "url": "https://sto2.romsforever.co/0:/Xbox-360-Digital/Escapists%2C%20The%20(World)%20(GOD).zip?e=1796251975&s=toDqHT6yR7AU8ombVtebz4ATkroiWyAa-CfNpPcoRK8",
+    "sha256": "",
+    "dlc": []
   }
+
 ]
