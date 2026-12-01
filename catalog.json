@@ -1,11 +1,23 @@
 [
   {
     "name": "Snes 360 Enhanced",
-    "description": "Snes Emulator for 360, extract file them upload the folder.",
+    "description": "Snes Emulator for xbox 360.",
     "type": "Homebrew",
     "status": "available",
     "url": "https://github.com/frankischilling/snes360-enhanced/releases/download/0.40/snes360-enhanced.v0.40.zip",
     "sha256": "2274cac8826182fc9eaf6ef9fd49b96148159363aae89ea96e72e54e50da15be",
+    "dlc": []
+  }
+]
+
+[
+  {
+    "name": "Pcsxr",
+    "description": "Ps1 Emulator for xbox 360.",
+    "type": "Homebrew",
+    "status": "available",
+    "url": "https://github.com/Wolf3s/pcsxr-360/releases/download/v2.1.1a/PCSXR360.2.1.1a.rar",
+    "sha256": "",
     "dlc": []
   }
 ]
